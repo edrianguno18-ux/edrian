@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(234, 234, 238);
+}
+header{
+    text-align: center;
+}
+#color1{
+    color: rgb(243, 120, 13);
+}
+#color2{
+    color: blue;
+}
+.img1{
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+    border-color: brown;
+}
+.footer-content{
+    margin-top: 40px;
+    color: rgb(18, 108, 210);
+    text-align: center;
+}
+#color3{
+    color: rgb(0, 21, 255);
+}
+#color4{
+    color: rgb(14, 2, 255);
+}
+#color5{
+    color: gold;
+}
